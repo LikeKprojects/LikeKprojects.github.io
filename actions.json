@@ -1,0 +1,7 @@
+[
+  {"type": "click", "selector": "#copyLetter"},
+  {"type": "assert", "selector": "#formHint", "property": "text", "equals": "Напишите сообщение — тогда его можно скопировать."},
+  {"type": "fill", "selector": "#fMessage", "value": "Привет! Проверка формы поддержки."},
+  {"type": "click", "selector": "#mailForm button[type=submit]"},
+  {"type": "assert", "selector": "#formHint", "property": "text", "equals": "Открываю почтовую программу… Если письмо не открылось — скопируйте текст кнопкой рядом и отправьте на lk_company@internet.ru"}
+]
